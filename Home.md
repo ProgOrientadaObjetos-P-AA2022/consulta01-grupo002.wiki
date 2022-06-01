@@ -1,1 +1,1 @@
-Welcome to the consulta01-grupo002 wiki!
+Bienvenido a la consulta del grupo002. Esperamos que te guste nuestro contenido :))
