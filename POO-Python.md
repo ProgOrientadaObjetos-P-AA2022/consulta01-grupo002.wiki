@@ -7,3 +7,8 @@ La definición de programación orientada objetos se encuentra establecido por u
 
 **Organizador Grafico sobre los pilares de la Programación Orientada a Objetos**
 ![POO1](https://i.ibb.co/ySJvwxT/Pilares-de-la-POO.png)
+
+**¿Cómo declaro un objeto en Python?**
+Para declarar o tecnicamente inicializar un objeto en Python debemos usar el nombre de la clase y posteriormente se añaden paréntesis (como si se llamara a una función).
+![WhatsApp Image 2022-06-03 at 8 42 58 PM](https://user-images.githubusercontent.com/92813843/171971777-f3fe3a26-f0aa-4166-979e-45c3026a75ec.jpeg)
+
